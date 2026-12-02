@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #050505;
+  --surface: #101010;
+  --chrome: #c0c4c9;
+  --platinum: #f4f5f6;
+  --muted: #858585;
+  --border: #242424;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  isolation: isolate;
+
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(192, 196, 201, 0.09) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(192, 196, 201, 0.09) 1px,
+      transparent 1px
+    );
+
+  background-size: 40px 40px;
+
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 20%,
+    transparent 85%
+  );
+}
+
+@media(min-width:1400px){
+  .container{
+    max-width: 80rem;
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+}
+.container{
+  margin: auto;
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+/* Header */
+header .menu-icon span{
+  display: inline-block;
+  width: 50px;
+  height: 3px;
+  border-radius: 50px;
+  background-color: var(--platinum);
+}
+
+
+
+.particles {
+  width: 100%;
+  position: relative;
+}
+
+.particle-text {
+  width: 100%;
+  height: 100%;
+}
+
+.particle-text canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
