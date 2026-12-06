@@ -37,13 +37,13 @@ const toolGroups = [
 
 export default function TechStack() {
   return (
-    <section className="w-full bg-(--bg) px-6 py-32 text-(--platinum) md:px-12 lg:px-20">
+    <section className="w-full bg-(--bg) px-6 py-32 text-(--platinum) md:px-12 lg:px-20" id="tech">
       <div className="mx-auto max-w-7xl">
 
         {/* Section Header */}
         <div className="mb-20 flex items-center justify-between border-b border-(--border) pb-5">
           <span className="text-[11px] tracking-[2px] text-(--muted)">
-            04 / TOOLKIT
+            TOOLS
           </span>
 
           <span className="text-[11px] tracking-[2px] text-(--muted)">

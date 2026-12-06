@@ -1,7 +1,7 @@
 
 export default function About() {
   return (
-    <section className="relative w-full overflow-hidden text-(--platinum) py-12">
+    <section className="relative w-full overflow-hidden text-(--platinum) py-12" id="about">
       <div className="container">
 
         {/* Section Header */}

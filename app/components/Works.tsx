@@ -8,13 +8,13 @@ export default function SelectedWork() {
   .slice(0, homeProjectsLimit);
 
   return (
-    <section className="relative px-5 py-28 md:px-10 md:py-40">
+    <section className="relative px-5 py-28 md:px-10 md:py-40" id="work">
       <div className="mx-auto max-w-[1400px]">
 
         {/* Section Header */}
         <div className="mb-20 flex items-center justify-between border-b border-(--border) pb-5">
           <span className="text-[11px] tracking-[2px] text-(--muted)">
-            05 / SELECTED WORK
+            SELECTED WORK
           </span>
 
           <span className="text-[11px] tracking-[1px] text-(--muted)">

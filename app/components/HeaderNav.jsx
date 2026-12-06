@@ -35,15 +35,24 @@ function HeaderNav() {
             }`}
           >
             <div className="relative flex h-full w-full items-center justify-start px-4">
+
               <ul className="flex flex-col gap-10">
                 <li className="text-6xl font-bold italic md:text-8xl">
-                  <Link href="/">Home</Link>
+                  <Link href="/" onClick={() => setOpenNav(false)}>
+                    Home
+                  </Link>
                 </li>
+
                 <li className="text-6xl font-bold italic md:text-8xl">
-                  <a href="#work">Work</a>
+                  <Link href="/projects" onClick={() => setOpenNav(false)}>
+                    Work
+                  </Link>
                 </li>
+
                 <li className="text-6xl font-bold italic md:text-8xl">
-                  <a href="#skills">Skills</a>
+                  <Link href="/#tech" onClick={() => setOpenNav(false)}>
+                    Skills
+                  </Link>
                 </li>
               </ul>
 

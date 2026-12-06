@@ -1,10 +1,14 @@
 
 import Link from "next/link";
 
+const whatsappMessage = encodeURIComponent(
+  "أهلاً محمد، حابب أتكلم معاك بخصوص مشروع جديد."
+);
+
 const socialLinks = [
   { name: "LINKEDIN", href: "#" },
   { name: "GITHUB", href: "#" },
-  { name: "BEHANCE", href: "#" },
+  { name: "WHATSAPP", href: `https://wa.me/201006830249?text=${whatsappMessage}` },
 ];
 
 const navigation = [
@@ -34,11 +38,22 @@ export default function Footer() {
             </h2>
 
             <a
-              href="mailto:hello@example.com"
+              href="mailto:m.sallam1920@gmail.com"
               className="mt-10 inline-flex items-center gap-5 border border-(--chrome) px-7 py-5 text-[11px] tracking-[2px] text-(--platinum)"
             >
               LET&apos;S TALK
-              <span>↗</span>
+              
+                        <svg fill="#ffffff" width="20px" height="20px" viewBox="0 0 256 256" id="Flat" xmlns="http://www.w3.org/2000/svg" stroke="#ffffff">
+
+                        <g id="SVGRepo_bgCarrier" strokeWidth="0"/>
+
+                        <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"/>
+
+                        <g id="SVGRepo_iconCarrier">
+
+                        <path d="M200,64V168a8,8,0,0,1-16,0V83.314L69.65674,197.65723a8.00018,8.00018,0,0,1-11.31348-11.31446L172.686,72H88a8,8,0,0,1,0-16H192A8.00039,8.00039,0,0,1,200,64Z"/> </g>
+
+                        </svg>
             </a>
           </div>
 
@@ -50,10 +65,10 @@ export default function Footer() {
             </p>
 
             <a
-              href="mailto:hello@example.com"
+              href="mailto:m.sallam1920@gmail.com"
               className="mt-8 text-lg text-(--platinum) underline decoration-(--border) underline-offset-8"
             >
-              hello@example.com
+              m.sallam1920@gmail.com
             </a>
           </div>
 
@@ -120,22 +135,11 @@ export default function Footer() {
           </div>
 
         </div>
-
-
       </div>
 
-      {/* Giant Background Typography */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none mt-8 select-none overflow-hidden"
-      >
-        <div className="text-center text-[22vw] font-bold leading-[0.72] tracking-[-0.09em] text-(--surface) whitespace-nowrap">
-          SALLAM
-        </div>
-      </div>
 
     {/* Bottom Info */}
-    <div className="flex flex-col gap-4 py-7 text-[10px] tracking-[1px] text-(--muted) md:flex-row md:items-center md:justify-between max-w-[90%] m-auto">
+    <div className="flex flex-col gap-4 py-7 text-[10px] tracking-[1px] text-(--muted) md:flex-row items-center md:justify-between container">
         <span>© {new Date().getFullYear()} MOHAMED SALLAM All rights reserved.</span>
 
         <span>Developed by M.S</span>
