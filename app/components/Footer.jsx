@@ -140,7 +140,7 @@ export default function Footer() {
 
     {/* Bottom Info */}
     <div className="flex flex-col gap-4 py-7 text-[10px] tracking-[1px] text-(--muted) md:flex-row items-center md:justify-between container">
-        <span>© {new Date().getFullYear()} MOHAMED SALLAM All rights reserved.</span>
+        <span>©2026 MOHAMED SALLAM All rights reserved.</span>
 
         <span>Developed by M.S</span>
 
