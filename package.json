@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
     "@tsparticles/all": "^4.6.0",
     "@tsparticles/engine": "^4.6.0",
     "@tsparticles/react": "^4.6.0",

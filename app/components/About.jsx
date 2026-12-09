@@ -1,16 +1,22 @@
+"use client"
+
+import userTextAnimations from '../hooks/useTextAnimations'
 
 export default function About() {
+
+  const container = userTextAnimations();
+
   return (
     <section className="relative w-full overflow-hidden text-(--platinum) py-12" id="about">
       <div className="container">
 
         {/* Section Header */}
-        <div className="mb-20 flex items-center justify-between border-b border-(--border) pb-5">
-          <span className="text-[11px] tracking-[2px] text-(--muted)">
+        <div ref={container} className="mb-20 flex items-center justify-between border-b border-(--border) pb-5">
+          <span className="text-[11px] tracking-[2px] text-(--muted)" data-split="chars">
             03 / ABOUT ME
           </span>
 
-          <span className="text-[11px] tracking-[2px] text-(--muted)">
+          <span className="text-[11px] tracking-[2px] text-(--muted)" data-split="words">
             THE MIND BEHIND THE CODE
           </span>
         </div>
